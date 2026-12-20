@@ -1,6 +1,6 @@
 # Hi, I'm Harsh Mulodhia
 
-M.Tech Robotics student at **IIT Delhi** (department rank 3), B.Tech Mechanical Engineering from IIT Kanpur.
+M.Tech Robotics student at **IIT Delhi**, B.Tech Mechanical Engineering from IIT Kanpur.
 I work on **robot learning**: vision-language-action policies, reinforcement learning and control. I care about measuring results honestly, with paired tests, pre-registered gates and confidence intervals, and I report the nulls too.
 
 - Thesis: generator-matching action heads for VLA-JEPA (simulation, LIBERO / LIBERO-Plus)
